@@ -64,6 +64,7 @@ The application follows a client-server architecture.
 
 ## Project Structure
 
+```text
 AI-Resume-Analyser/
 │
 ├── backend/
@@ -83,24 +84,24 @@ AI-Resume-Analyser/
 │   └── package.json
 │
 └── README.md
-
+```
 
 ## Installation and Setup
 
 ### 1. Clone the Repository
 
-
+```bash
 git clone https://github.com/aniket-2929/ai-resume-analyser.git
 cd ai-resume-analyser
-
+```
 
 ### 2. Backend Setup
 
-
+```bash
 cd backend
 npm install
 npm run dev
-
+```
 
 Configure the backend environment variables before starting the server.
 
@@ -114,10 +115,11 @@ Required variables:
 
 Open another terminal:
 
+```bash
 cd frontend
 npm install
 npm start
-
+```
 
 The frontend runs locally at:
 
@@ -135,4 +137,4 @@ The backend runs locally at:
 
 ## Project Objective
 
-The main objective of this project is to simplify the resume evaluation process by using AI to help job seekers understand their strengths, identify skill gaps, improve ATS compatibility, and prepare better applications for job opportunities.1. 
+The main objective of this project is to simplify the resume evaluation process by using AI to help job seekers understand their strengths, identify skill gaps, improve ATS compatibility, and prepare better applications for job opportunities.
